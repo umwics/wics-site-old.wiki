@@ -1,4 +1,5 @@
 _Issue #129: [https://github.com/umwics/wics-site/issues/129](https://github.com/umwics/wics-site/issues/129)_
+_By Evan Madill (UMEvan)_
 
 Deployments started to fail during build as shown https://github.com/umwics/wics-site/runs/715607280
 
